@@ -1,8 +1,8 @@
 ### Debanjan Das · Site Reliability Engineering
 
 I build open-source tools that let AI agents do on-call work safely, and the control plane that holds those agents to
-an error budget the way we hold services to one. Every tool runs offline in minutes, with no cloud account and no API
-key.
+an error budget the way we hold services to one. Each tool below runs offline in minutes, with no cloud account and no
+API key.
 
 **[How the repositories fit together →](https://debanjan0212.github.io)** · [debanjansre.online](https://debanjansre.online)
 
@@ -22,5 +22,6 @@ agent-harness-sdk ──spans──▶ Themis ──incidents──▶ Aegis War
 ```
 
 Every repository is held to the same [standards](https://debanjan0212.github.io/standards/): pull requests only,
-actions pinned by commit, secret, dependency and code scanning in every active repository, and a
-[scorecard](https://debanjan0212.github.io/scorecard/) regenerated daily.
+actions pinned by commit, and scanning for secrets, vulnerable dependencies and code issues. The five tools above
+scan on every change. The standards page lists where a repository still falls short, and a
+[scorecard](https://debanjan0212.github.io/scorecard/), regenerated daily, checks each one.
